@@ -6,16 +6,6 @@ author_profile: true
 
 ## Working Papers
 
-### The Diffusion of Artificial Intelligence in France
-*with Philippe Aghion, Antonin Bergeaud and Simon Bunel*  [[English](/files/AI_Diffusion_in_France_English.pdf)] · [[French](/files/aghion2025diffusion.pdf)]
-
-<button class="abstract-toggle-button" type="button" aria-expanded="false" aria-controls="abstract-1">Show abstract</button>
-<div class="paper-abstract-container" id="abstract-1" hidden>
-  <p class="paper-abstract">
-Drawing on more than 120 million online job postings in France since 2019, this study examines how artificial intelligence (AI) spreads across firms and how it affects employment. AI diffusion is highly uneven, with adoption particularly advanced in certain sectors (information technology, finance, and consulting) and among large early adopters. This heterogeneity also has a geographical dimension. AI job postings are concentrated in local labor markets that host research clusters or specialized industries, such as semiconductors, insurance, and aerospace. We show that firms with greater exposure to AI were significantly more likely to recruit AI specialists following the release of ChatGPT. At the same time, job creation declined in relative terms in the occupations most exposed to AI. Hiring for AI roles is nevertheless associated with increases in labor productivity and sales, alongside higher total employment at the firms concerned. Employment growth is driven by highly exposed occupations, while employment in less exposed occupations falls.
-  </p>
-</div>
-
 ### Innovation and Competition in the AI Industry: Is Frontier AI Development Sustainable?
 [[Paper](/files/Innovation_and_Competition_in_the_AI_Industry.pdf)] · [[Policy note](/files/LIFT_PolicyPaper_2026-04_English.pdf)]
 
@@ -23,6 +13,16 @@ Drawing on more than 120 million online job postings in France since 2019, this 
 <div class="paper-abstract-container" id="abstract-2" hidden>
   <p class="paper-abstract">
 Developing frontier AI is increasingly costly. Another feature of the AI industry, however, is the speed at which competitors catch up technologically, exposing frontier developers to intense price competition. Can frontier AI development remain economically viable under these conditions? With OpenRouter usage data we study competition and innovation dynamics in the AI sector. Event-study estimates associate frontier-model releases with a 69% increase in providers’ revenue and lower-cost catch-up with an estimated 26% decline in revenue for exposed incumbent portfolios in the reference specification. Users nevertheless redirect spending toward new, higher-quality models from incumbent providers, while frontier users continue to favor high-quality alternatives. These patterns are consistent with defensive innovation and persistent demand for frontier capabilities. We develop and calibrate a Schumpeterian-style model reflecting AI’s general-purpose character: frontier advances open additional uses, while cheaper catch-up broadens adoption of established capabilities. Our quantitative analysis shows that rapid market expansion can sustain frontier innovation despite catch-up and partial exhaustion of new uses, by preserving returns to serving users with demanding capability requirements. Alternative scenarios reveal a trade-off: limiting replication of frontier quality protects innovation rewards and induces greater frontier expansion and further automation, but slows the diffusion of these advances into inexpensive models, while easing knowledge spillovers lowers frontier quality after three years in the simulations. These findings link frontier sustainability to market growth and the balance between innovation rewards and affordable diffusion.
+  </p>
+</div>
+
+### The Diffusion of Artificial Intelligence in France
+*with Philippe Aghion, Antonin Bergeaud and Simon Bunel*  [[English](/files/AI_Diffusion_in_France_English.pdf)] · [[French](/files/aghion2025diffusion.pdf)]
+
+<button class="abstract-toggle-button" type="button" aria-expanded="false" aria-controls="abstract-1">Show abstract</button>
+<div class="paper-abstract-container" id="abstract-1" hidden>
+  <p class="paper-abstract">
+Drawing on more than 120 million online job postings in France since 2019, this study examines how artificial intelligence (AI) spreads across firms and how it affects employment. AI diffusion is highly uneven, with adoption particularly advanced in certain sectors (information technology, finance, and consulting) and among large early adopters. This heterogeneity also has a geographical dimension. AI job postings are concentrated in local labor markets that host research clusters or specialized industries, such as semiconductors, insurance, and aerospace. We show that firms with greater exposure to AI were significantly more likely to recruit AI specialists following the release of ChatGPT. At the same time, job creation declined in relative terms in the occupations most exposed to AI. Hiring for AI roles is nevertheless associated with increases in labor productivity and sales, alongside higher total employment at the firms concerned. Employment growth is driven by highly exposed occupations, while employment in less exposed occupations falls.
   </p>
 </div>
 
