@@ -6,17 +6,13 @@ author_profile: true
 
 ## Working Papers
 
-### Diffusion de l'intelligence artificielle en France
-*with Philippe Aghion, Antonin Bergeaud and Simon Bunel*  [[Paper](/files/aghion2025diffusion.pdf)]
+### The Diffusion of Artificial Intelligence in France
+*with Philippe Aghion, Antonin Bergeaud and Simon Bunel*  [[English](/files/AI_Diffusion_in_France_English.pdf)] · [[French](/files/aghion2025diffusion.pdf)]
 
 <button class="abstract-toggle-button" type="button" aria-expanded="false" aria-controls="abstract-1">Show abstract</button>
 <div class="paper-abstract-container" id="abstract-1" hidden>
   <p class="paper-abstract">
-Using more than 120 million online job postings in France since 2019, 
-we document the diffusion of artificial intelligence across firms, sectors 
-and regions, and study its effects on labor demand. We find that AI adoption 
-is highly concentrated and is associated with higher productivity, revenues 
-and employment, together with a reallocation of hiring across occupations.
+Drawing on more than 120 million online job postings in France since 2019, this study examines how artificial intelligence (AI) spreads across firms and how it affects employment. AI diffusion is highly uneven, with adoption particularly advanced in certain sectors (information technology, finance, and consulting) and among large early adopters. This heterogeneity also has a geographical dimension. AI job postings are concentrated in local labor markets that host research clusters or specialized industries, such as semiconductors, insurance, and aerospace. We show that firms with greater exposure to AI were significantly more likely to recruit AI specialists following the release of ChatGPT. At the same time, job creation declined in relative terms in the occupations most exposed to AI. Hiring for AI roles is nevertheless associated with increases in labor productivity and sales, alongside higher total employment at the firms concerned. Employment growth is driven by highly exposed occupations, while employment in less exposed occupations falls.
   </p>
 </div>
 
