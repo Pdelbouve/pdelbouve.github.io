@@ -16,17 +16,17 @@ Drawing on more than 120 million online job postings in France since 2019, this 
   </p>
 </div>
 
-## Work in Progress
-
 ### Innovation and Competition in the AI Industry: Is Frontier AI Development Sustainable?
 [[Paper](/files/Innovation_and_Competition_in_the_AI_Industry.pdf)] · [[Policy note](/files/LIFT_PolicyPaper_2026-04_English.pdf)]
 
 <button class="abstract-toggle-button" type="button" aria-expanded="false" aria-controls="abstract-2">Show abstract</button>
 <div class="paper-abstract-container" id="abstract-2" hidden>
   <p class="paper-abstract">
-Developing frontier AI is increasingly costly. Another feature of the AI industry, however, is the speed at which competitors catch up technologically, exposing frontier developers to intense price competition. Can frontier AI development remain economically viable under these conditions? With OpenRouter usage data we study competition and innovation dynamics in the AI sector. Event-study estimates associate frontier-model releases with a 69% increase in providers’ revenue and lower-cost catch-up with a 26% decline in exposed incumbents’ revenue. Users nevertheless redirect spending toward new, higher-quality models from incumbent providers, while frontier users continue to favor high-quality alternatives. These patterns are consistent with defensive innovation and persistent demand for frontier capabilities. We develop and calibrate a Schumpeterian-style model reflecting AI’s general-purpose character: frontier advances open additional uses, while cheaper catch-up broadens adoption of established capabilities. Our preliminary quantitative analysis shows continued frontier progress even under catch-up and partial exhaustion of new uses, with investment particularly sensitive to background demand growth. Alternative scenarios illustrate how stronger protection of innovation rewards can support frontier research and further automation while raising the cost of accessing established capabilities. These findings link frontier sustainability to market expansion and the balance between innovation rewards and affordable diffusion.
+Developing frontier AI is increasingly costly. Another feature of the AI industry, however, is the speed at which competitors catch up technologically, exposing frontier developers to intense price competition. Can frontier AI development remain economically viable under these conditions? With OpenRouter usage data we study competition and innovation dynamics in the AI sector. Event-study estimates associate frontier-model releases with a 69% increase in providers’ revenue and lower-cost catch-up with an estimated 26% decline in revenue for exposed incumbent portfolios in the reference specification. Users nevertheless redirect spending toward new, higher-quality models from incumbent providers, while frontier users continue to favor high-quality alternatives. These patterns are consistent with defensive innovation and persistent demand for frontier capabilities. We develop and calibrate a Schumpeterian-style model reflecting AI’s general-purpose character: frontier advances open additional uses, while cheaper catch-up broadens adoption of established capabilities. Our quantitative analysis shows that rapid market expansion can sustain frontier innovation despite catch-up and partial exhaustion of new uses, by preserving returns to serving users with demanding capability requirements. Alternative scenarios reveal a trade-off: limiting replication of frontier quality protects innovation rewards and induces greater frontier expansion and further automation, but slows the diffusion of these advances into inexpensive models, while easing knowledge spillovers lowers frontier quality after three years in the simulations. These findings link frontier sustainability to market growth and the balance between innovation rewards and affordable diffusion.
   </p>
 </div>
+
+## Work in Progress
 
 ### AI adoption, weak Links, and organizational creative-destruction
 
